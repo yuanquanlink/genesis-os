@@ -1,3 +1,5 @@
+> **The One 系列**：本仓库为 The One 体系成员，相关仓库：[the-one-life](https://github.com/yuanquanlink/the-one-life) · [the-one-mobile](https://github.com/yuanquanlink/the-one-mobile) · [the-one-dsh-plugins](https://github.com/yuanquanlink/the-one-dsh-plugins) · [agent-hub](https://github.com/yuanquanlink/agent-hub)。
+
 # Genesis OS
 
 **一个面向个人 AI 工作流、能力校验与本地知识库（Vault）的操作系统式工作台原型。**
